@@ -14,6 +14,7 @@
 */
 
 export class IPFS {
+    constructor()
     constructor(host: string, port: number, ssl: boolean)
 
     setIPFSNode(host: string, port: number, ssl: boolean): void
