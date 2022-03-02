@@ -222,6 +222,8 @@ describe('TxTypeEthereumAccessList', () => {
                 propertiesForUnnecessary.roleAccountUpdateKey,
                 propertiesForUnnecessary.roleFeePayerKey,
                 propertiesForUnnecessary.humanReadable,
+                propertiesForUnnecessary.maxPriorityFeePerGas,
+                propertiesForUnnecessary.maxFeePerGas,
             ]
 
             for (let i = 0; i < unnecessaries.length; i++) {
